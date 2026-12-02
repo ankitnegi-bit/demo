@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://portaluat.dmcc.ae/communitylogin?startURL=%2F",
+  "usernameSelector": "input[name='j_id0:j_id8:username']",
+  "passwordSelector": "input[name='j_id0:j_id8:password']",
+  "loginButtonSelector": "input[name='j_id0:j_id8:j_id42']",
+  "authenticatedUrl": "https://portaluat.dmcc.ae/PortalHome?popup1=EID_Medical_Modal#sanctionModal"
+}

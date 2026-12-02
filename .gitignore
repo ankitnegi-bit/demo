@@ -1,0 +1,4 @@
+.env
+environment_Setup/auth-json-uat.json
+node_modules/
+artifacts/
